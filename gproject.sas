@@ -324,7 +324,7 @@ ods html style=statistical;
 
 * manufacturer against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar manufacturer / response=logPrice dataskin=gloss datalabel
+  vbar manufacturer / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "manufacturer";
 yaxis label  = "logprice"; 
@@ -334,7 +334,7 @@ yaxis label  = "logprice";
 
   * type against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar type / response=logPrice dataskin=gloss datalabel
+  vbar type / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "type";
 yaxis label  = "logprice"; 
@@ -344,7 +344,7 @@ yaxis label  = "logprice";
 
   * condition against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar condition / response=logPrice dataskin=gloss datalabel
+  vbar condition / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "condition";
 yaxis label  = "logprice"; 
@@ -353,7 +353,7 @@ yaxis label  = "logprice";
   run;
     * title_status against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar title_status / response=logPrice dataskin=gloss datalabel
+  vbar title_status / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "title_status";
 yaxis label  = "logprice"; 
@@ -362,7 +362,7 @@ yaxis label  = "logprice";
   run;
   * cylinders against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar cylinders / response=logPrice dataskin=gloss datalabel
+  vbar cylinders / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "cylinders";
 yaxis label  = "logprice"; 
@@ -371,7 +371,7 @@ yaxis label  = "logprice";
   run;
     * region against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar region / response=logPrice dataskin=gloss datalabel
+  vbar region / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "region";
 yaxis label  = "logprice"; 
@@ -380,7 +380,7 @@ yaxis label  = "logprice";
   run;
       * drive against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar drive / response=logPrice dataskin=gloss datalabel
+  vbar drive / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "drive";
 yaxis label  = "logprice"; 
@@ -389,7 +389,7 @@ yaxis label  = "logprice";
   run;
       * transmission against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar transmission / response=logPrice dataskin=gloss datalabel
+  vbar transmission / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "transmission";
 yaxis label  = "logprice"; 
@@ -398,7 +398,7 @@ yaxis label  = "logprice";
   run;
       * paint_color against logprice plot; 
 proc sgplot data=gproject.UsedCars7;
-  vbar paint_color / response=logPrice dataskin=gloss datalabel
+  vbar paint_color / response=logPrice stat=mean dataskin=gloss datalabel
        categoryorder=respdesc nostatlabel;
 	   xaxis label = "paint_color";
 yaxis label  = "logprice"; 
